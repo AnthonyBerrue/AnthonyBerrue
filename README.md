@@ -98,7 +98,7 @@
 </p>
 
 <p align="center">
-  <sub>⏱️ Mise à jour automatique : <b>dimanche 13 décembre à 14:13</b> (Europe/Paris)</sub>
+  <sub>⏱️ Mise à jour automatique : <b>lundi 14 décembre à 08:43</b> (Europe/Paris)</sub>
 </p>
 
 ---
@@ -112,5 +112,5 @@
 ---
 
 <p align="center">
-  <sub>© dimanche 13 décembre à 14:13 — Anthony Berrué • Design épuré, accessible & maintenable.</sub>
+  <sub>© lundi 14 décembre à 08:43 — Anthony Berrué • Design épuré, accessible & maintenable.</sub>
 </p>
